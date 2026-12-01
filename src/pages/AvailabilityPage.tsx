@@ -126,7 +126,7 @@ export default function AvailabilityPage() {
   return (
     <MobileFrame height={944}>
       <div
-        className="flex flex-col min-h-[944px] bg-[#f8fafc] size-full relative"
+        className="flex flex-col min-h-[944px] bg-[#F4F8FA] size-full relative"
         data-testid="availability-page"
         data-status={status}
       >
@@ -138,62 +138,62 @@ export default function AvailabilityPage() {
         </div>
 
         {/* Navigation Header */}
-        <header className="flex h-[56px] items-center justify-between border-b border-[#cbd5e1] bg-white/95 backdrop-blur-[12px] px-4 shrink-0">
+        <header className="flex h-[56px] items-center justify-between border-b border-[#8999A6] bg-white/95 backdrop-blur-[12px] px-4 shrink-0">
           <button
             type="button"
             onClick={handleChangeVehicleSize}
             data-testid="back-to-vehicle-btn"
             aria-label="Back to Vehicle Size"
-            className="flex size-9 cursor-pointer items-center justify-center rounded-full text-[#0b2341] hover:bg-[#f1f5f9] transition-colors"
+            className="flex size-9 cursor-pointer items-center justify-center rounded-full text-[#022B4F] hover:bg-[#F4F8FA] transition-colors"
           >
             <img alt="Back" className="size-5" src={imgSvg6} />
           </button>
-          <h1 className={`${FONT} text-[16px] font-bold text-[#0b2341] tracking-[-0.4px]`}>
+          <h1 className={`${FONT} text-[16px] font-bold text-[#022B4F] tracking-[-0.4px]`}>
             Check Vehicle Availability
           </h1>
           <button
             type="button"
             onClick={() => navigate("/services")}
             data-testid="cancel-button"
-            className={`${FONT} text-[12px] font-medium text-[#e11d48] hover:underline cursor-pointer`}
+            className={`${FONT} text-[12px] font-medium text-[#FA0702] hover:underline cursor-pointer`}
           >
             Cancel
           </button>
         </header>
 
         {/* Progress Stepper Header */}
-        <div className="bg-white border-b border-[#cbd5e1] px-4 py-3 shrink-0">
+        <div className="bg-white border-b border-[#8999A6] px-4 py-3 shrink-0">
           <div className="flex items-center justify-between">
             {/* Step 1: Journey (Completed) */}
             <div className="flex items-center gap-1.5" data-testid="step-journey">
-              <div className="flex size-5 items-center justify-center rounded-full bg-[#059669]">
+              <div className="flex size-5 items-center justify-center rounded-full bg-[#05C1F4]">
                 <img alt="Completed" className="size-3" src={imgSvg} />
               </div>
-              <span className={`${FONT} text-[12px] text-[#0b2341] font-medium`}>
+              <span className={`${FONT} text-[12px] text-[#022B4F] font-medium`}>
                 1 Journey
               </span>
             </div>
 
-            <div className="flex-1 mx-2 h-[2px] bg-[#0b2341]" />
+            <div className="flex-1 mx-2 h-[2px] bg-[#63B3FF]" />
 
             {/* Step 2: Vehicle (Active) */}
             <div className="flex items-center gap-1.5" data-testid="step-vehicle">
-              <span className="flex size-5 items-center justify-center rounded-full bg-[#0b2341] text-white text-[10px] font-bold">
+              <span className="flex size-5 items-center justify-center rounded-full bg-[#63B3FF] text-white text-[10px] font-bold">
                 2
               </span>
-              <span className={`${FONT} text-[12px] text-[#0b2341] font-bold`}>
+              <span className={`${FONT} text-[12px] text-[#022B4F] font-bold`}>
                 Vehicle
               </span>
             </div>
 
-            <div className="flex-1 mx-2 h-[2px] bg-[#94a3b8]" />
+            <div className="flex-1 mx-2 h-[2px] bg-[#8999A6]" />
 
             {/* Step 3: Confirm (Upcoming) */}
             <div className="flex items-center gap-1.5" data-testid="step-confirm">
-              <span className="flex size-5 items-center justify-center rounded-full border border-[#94a3b8] bg-[#f1f5f9] text-[#334155] text-[10px] font-medium">
+              <span className="flex size-5 items-center justify-center rounded-full border border-[#8999A6] bg-[#F4F8FA] text-[#3F5D75] text-[10px] font-medium">
                 3
               </span>
-              <span className={`${FONT} text-[12px] text-[#334155]`}>
+              <span className={`${FONT} text-[12px] text-[#3F5D75]`}>
                 Confirm
               </span>
             </div>
@@ -204,7 +204,7 @@ export default function AvailabilityPage() {
         <main className="flex-1 p-4 flex flex-col gap-3.5 overflow-y-auto">
           {/* SECTION 1: JOURNEY SUMMARY (Identical in all 3 states) */}
           <section
-            className="bg-white border border-[#cbd5e1] rounded-[12px] p-3.5 flex flex-col gap-3 shadow-2xs"
+            className="bg-white border border-[#8999A6] rounded-[12px] p-3.5 flex flex-col gap-3 shadow-2xs"
             data-testid="journey-summary-card"
           >
             {/* Pickup & Destination Timeline */}
@@ -212,20 +212,20 @@ export default function AvailabilityPage() {
               {/* Pickup */}
               <div className="flex items-start gap-2.5">
                 <div className="flex flex-col items-center pt-1">
-                  <div className="size-2.5 rounded-full bg-[#2563eb] ring-2 ring-[#bfdbfe]" />
-                  <div className="w-[2px] h-5 bg-[#94a3b8] my-0.5" />
+                  <div className="size-2.5 rounded-full bg-[#63B3FF] ring-2 ring-[#DCF5FF]" />
+                  <div className="w-[2px] h-5 bg-[#8999A6] my-0.5" />
                 </div>
                 <div className="flex-1 min-w-0">
-                  <span className={`${FONT} text-[10px] font-bold tracking-[0.5px] uppercase text-[#1e293b]`}>
+                  <span className={`${FONT} text-[10px] font-bold tracking-[0.5px] uppercase text-[#022B4F]`}>
                     PICKUP LOCATION
                   </span>
                   <p
                     data-testid="summary-pickup-title"
-                    className={`${FONT} text-[12px] font-bold text-[#0b2341] truncate leading-tight mt-0.5`}
+                    className={`${FONT} text-[12px] font-bold text-[#022B4F] truncate leading-tight mt-0.5`}
                   >
                     {pickup.title}
                   </p>
-                  <p className={`${FONT} text-[11px] text-[#334155] truncate mt-0.5`}>
+                  <p className={`${FONT} text-[11px] text-[#3F5D75] truncate mt-0.5`}>
                     {pickup.sub}
                   </p>
                 </div>
@@ -234,19 +234,19 @@ export default function AvailabilityPage() {
               {/* Destination */}
               <div className="flex items-start gap-2.5">
                 <div className="pt-0.5">
-                  <div className="size-2.5 rounded-full bg-[#059669] ring-2 ring-[#a7f3d0]" />
+                  <div className="size-2.5 rounded-full bg-[#05C1F4] ring-2 ring-[#DCF5FF]" />
                 </div>
                 <div className="flex-1 min-w-0">
-                  <span className={`${FONT} text-[10px] font-bold tracking-[0.5px] uppercase text-[#1e293b]`}>
+                  <span className={`${FONT} text-[10px] font-bold tracking-[0.5px] uppercase text-[#022B4F]`}>
                     DESTINATION
                   </span>
                   <p
                     data-testid="summary-dest-title"
-                    className={`${FONT} text-[12px] font-bold text-[#0b2341] truncate leading-tight mt-0.5`}
+                    className={`${FONT} text-[12px] font-bold text-[#022B4F] truncate leading-tight mt-0.5`}
                   >
                     {dest.title}
                   </p>
-                  <p className={`${FONT} text-[11px] text-[#334155] truncate mt-0.5`}>
+                  <p className={`${FONT} text-[11px] text-[#3F5D75] truncate mt-0.5`}>
                     {dest.sub}
                   </p>
                 </div>
@@ -254,34 +254,34 @@ export default function AvailabilityPage() {
             </div>
 
             {/* Date/Time and Passenger Grid */}
-            <div className="border-t border-[#cbd5e1] pt-2.5 grid grid-cols-2 gap-2">
+            <div className="border-t border-[#8999A6] pt-2.5 grid grid-cols-2 gap-2">
               {/* Date & Time */}
-              <div className="bg-[#f8fafc] border border-[#cbd5e1] rounded-[8px] p-2 flex flex-col gap-1">
+              <div className="bg-[#F4F8FA] border border-[#8999A6] rounded-[8px] p-2 flex flex-col gap-1">
                 <div className="flex items-center gap-1.5">
                   <img alt="" className="size-3.5" src={imgSvg1} />
-                  <span className={`${FONT} text-[10px] font-bold uppercase tracking-[0.5px] text-[#1e293b]`}>
+                  <span className={`${FONT} text-[10px] font-bold uppercase tracking-[0.5px] text-[#022B4F]`}>
                     JOURNEY DATE & TIME
                   </span>
                 </div>
                 <p
                   data-testid="summary-datetime-val"
-                  className={`${FONT} text-[12px] font-bold text-[#0b2341] mt-0.5`}
+                  className={`${FONT} text-[12px] font-bold text-[#022B4F] mt-0.5`}
                 >
                   {formatDateDisplay(journeyDate)}, {journeyTime}
                 </p>
               </div>
 
               {/* Passenger Count */}
-              <div className="bg-[#f8fafc] border border-[#cbd5e1] rounded-[8px] p-2 flex flex-col gap-1">
+              <div className="bg-[#F4F8FA] border border-[#8999A6] rounded-[8px] p-2 flex flex-col gap-1">
                 <div className="flex items-center gap-1.5">
                   <img alt="" className="size-3.5" src={imgSvg2} />
-                  <span className={`${FONT} text-[10px] font-bold uppercase tracking-[0.5px] text-[#1e293b]`}>
+                  <span className={`${FONT} text-[10px] font-bold uppercase tracking-[0.5px] text-[#022B4F]`}>
                     PASSENGER COUNT
                   </span>
                 </div>
                 <p
                   data-testid="summary-passenger-val"
-                  className={`${FONT} text-[12px] font-bold text-[#0b2341] mt-0.5`}
+                  className={`${FONT} text-[12px] font-bold text-[#022B4F] mt-0.5`}
                 >
                   {passengerCount} {passengerCount === 1 ? "Passenger" : "Passengers"}
                 </p>
@@ -289,26 +289,26 @@ export default function AvailabilityPage() {
             </div>
 
             {/* Fleet Class Card */}
-            <div className="bg-[#f8fafc] border border-[#cbd5e1] rounded-[8px] p-2.5 flex items-center justify-between">
+            <div className="bg-[#F4F8FA] border border-[#8999A6] rounded-[8px] p-2.5 flex items-center justify-between">
               <div className="flex items-center gap-2">
                 <img alt="" className="size-4 shrink-0" src={imgSvg3} />
                 <div>
-                  <span className={`${FONT} text-[10px] font-bold uppercase tracking-[0.5px] text-[#1e293b]`}>
+                  <span className={`${FONT} text-[10px] font-bold uppercase tracking-[0.5px] text-[#022B4F]`}>
                     REQUESTED FLEET CLASS
                   </span>
                   <p
                     data-testid="summary-fleet-val"
-                    className={`${FONT} text-[12px] font-bold text-[#0b2341] leading-tight`}
+                    className={`${FONT} text-[12px] font-bold text-[#022B4F] leading-tight`}
                   >
                     {fleetTitle} {fleetSub}
                   </p>
                 </div>
               </div>
-              <div className="bg-white border border-[#94a3b8] rounded px-2.5 py-1 text-right shadow-2xs">
-                <p className={`${FONT} text-[10px] text-[#334155] leading-tight`}>
+              <div className="bg-white border border-[#8999A6] rounded px-2.5 py-1 text-right shadow-2xs">
+                <p className={`${FONT} text-[10px] text-[#3F5D75] leading-tight`}>
                   Maximum {maxCapacity} passengers,
                 </p>
-                <p className={`${FONT} text-[10px] text-[#334155] leading-tight`}>
+                <p className={`${FONT} text-[10px] text-[#3F5D75] leading-tight`}>
                   excluding the driver.
                 </p>
               </div>
@@ -320,14 +320,14 @@ export default function AvailabilityPage() {
           {/* STATE 1: CHECKING (Screen 1 — Checking Vehicle Availability) */}
           {status === "CHECKING" && (
             <section
-              className="bg-white border border-[#cbd5e1] rounded-[12px] p-5 flex-1 flex flex-col items-center justify-between shadow-2xs min-h-[360px]"
+              className="bg-white border border-[#8999A6] rounded-[12px] p-5 flex-1 flex flex-col items-center justify-between shadow-2xs min-h-[360px]"
               data-testid="checking-state-card"
             >
               {/* Concentric Pulse Ring */}
               <div className="pt-2 flex flex-col items-center">
-                <div className="size-28 rounded-full bg-[#e0f2fe] border border-[#bae6fd] p-1 flex items-center justify-center animate-pulse">
-                  <div className="size-full rounded-full border-3 border-[#0284c7] flex items-center justify-center">
-                    <div className="size-16 rounded-full bg-white border border-[#cbd5e1] flex items-center justify-center shadow-xs">
+                <div className="size-28 rounded-full bg-[#e0f2fe] border border-[#DCF5FF] p-1 flex items-center justify-center animate-pulse">
+                  <div className="size-full rounded-full border-3 border-[#05C1F4] flex items-center justify-center">
+                    <div className="size-16 rounded-full bg-white border border-[#8999A6] flex items-center justify-center shadow-xs">
                       <img alt="" className="size-7" src={imgSvg5} />
                     </div>
                   </div>
@@ -336,29 +336,29 @@ export default function AvailabilityPage() {
 
               {/* Title & Description */}
               <div className="text-center flex flex-col items-center gap-1.5 px-3">
-                <h2 className={`${FONT} text-[16px] font-bold text-[#0b2341] tracking-[-0.4px]`}>
+                <h2 className={`${FONT} text-[16px] font-bold text-[#022B4F] tracking-[-0.4px]`}>
                   Checking Vehicle Availability...
                 </h2>
-                <p className={`${FONT} text-[12px] text-[#334155] leading-relaxed max-w-[280px]`}>
+                <p className={`${FONT} text-[12px] text-[#3F5D75] leading-relaxed max-w-[280px]`}>
                   We're checking whether a suitable vehicle is available for your selected journey date and time.
                 </p>
 
                 {/* 3 Animated Cyan Dots */}
                 <div className="flex items-center gap-1.5 py-2">
-                  <span className="size-2 rounded-full bg-[#0284c7] opacity-60 animate-bounce" />
-                  <span className="size-2 rounded-full bg-[#0284c7] opacity-60 animate-bounce delay-150" />
-                  <span className="size-2 rounded-full bg-[#0284c7] opacity-60 animate-bounce delay-300" />
+                  <span className="size-2 rounded-full bg-[#05C1F4] opacity-60 animate-bounce" />
+                  <span className="size-2 rounded-full bg-[#05C1F4] opacity-60 animate-bounce delay-150" />
+                  <span className="size-2 rounded-full bg-[#05C1F4] opacity-60 animate-bounce delay-300" />
                 </div>
               </div>
 
               {/* Bottom Simulation Info Banner */}
-              <div className="w-full bg-[#f0f9ff] border border-[#bae6fd] rounded-[8px] p-2.5 flex items-center gap-2.5">
+              <div className="w-full bg-[#DCF5FF] border border-[#DCF5FF] rounded-[8px] p-2.5 flex items-center gap-2.5">
                 <img alt="" className="size-4 shrink-0 animate-spin" src={imgSvg4} />
                 <div className="min-w-0 flex-1">
-                  <p className={`${FONT} text-[11px] font-bold text-[#0b2341] leading-tight`}>
+                  <p className={`${FONT} text-[11px] font-bold text-[#022B4F] leading-tight`}>
                     Checking {fleetTitle} availability for your selected journey...
                   </p>
-                  <p className={`${FONT} text-[10px] text-[#1e293b] mt-0.5`}>
+                  <p className={`${FONT} text-[10px] text-[#022B4F] mt-0.5`}>
                     Simulated availability check
                   </p>
                 </div>
@@ -369,12 +369,12 @@ export default function AvailabilityPage() {
           {/* STATE 2: AVAILABLE (Screen 2 — Vehicle Available) */}
           {status === "AVAILABLE" && (
             <section
-              className="bg-white border border-[#cbd5e1] rounded-[12px] p-5 flex flex-col items-center gap-4 shadow-2xs"
+              className="bg-white border border-[#8999A6] rounded-[12px] p-5 flex flex-col items-center gap-4 shadow-2xs"
               data-testid="available-state-card"
             >
               {/* Green Check Circle */}
-              <div className="size-16 rounded-full bg-[#ecfdf5] border border-[#a7f3d0] flex items-center justify-center">
-                <div className="size-11 rounded-full bg-[#d1fae5] flex items-center justify-center text-[#059669]">
+              <div className="size-16 rounded-full bg-[#DCF5FF] border border-[#05C1F4] flex items-center justify-center">
+                <div className="size-11 rounded-full bg-[#DCF5FF] flex items-center justify-center text-[#05C1F4]">
                   <Icon name="check" size={24} strokeWidth={3} />
                 </div>
               </div>
@@ -382,35 +382,35 @@ export default function AvailabilityPage() {
               {/* Status Pill Badge */}
               <div
                 data-testid="vehicle-available-badge"
-                className="bg-[#ecfdf5] border border-[#a7f3d0] text-[#059669] text-[12px] font-bold px-3.5 py-1 rounded-full flex items-center gap-1.5"
+                className="bg-[#DCF5FF] border border-[#05C1F4] text-[#022B4F] text-[12px] font-bold px-3.5 py-1 rounded-full flex items-center gap-1.5"
               >
-                <span className="size-2 rounded-full bg-[#059669]" />
+                <span className="size-2 rounded-full bg-[#05C1F4]" />
                 VEHICLE AVAILABLE
               </div>
 
               {/* Title & Subtext */}
               <div className="text-center flex flex-col items-center gap-1">
-                <h2 className={`${FONT} text-[18px] font-bold text-[#0b2341]`}>
+                <h2 className={`${FONT} text-[18px] font-bold text-[#022B4F]`}>
                   {fleetTitle} Available
                 </h2>
-                <p className={`${FONT} text-[12px] text-[#475569] leading-relaxed max-w-[280px]`}>
+                <p className={`${FONT} text-[12px] text-[#506B80] leading-relaxed max-w-[280px]`}>
                   A suitable vehicle is available for your selected journey date and time.
                 </p>
               </div>
 
               {/* Detail Box */}
-              <div className="w-full bg-[#f8fafc] border border-[#e2e8f0] rounded-[10px] p-3 flex items-center justify-between">
+              <div className="w-full bg-[#F4F8FA] border border-[#D5E2ED] rounded-[10px] p-3 flex items-center justify-between">
                 <div>
-                  <p className={`${FONT} text-[13px] font-bold text-[#1e293b]`}>
+                  <p className={`${FONT} text-[13px] font-bold text-[#022B4F]`}>
                     {fleetTitle} — {passengerCount} passengers
                   </p>
-                  <p className={`${FONT} text-[11px] text-[#64748b] mt-0.5`}>
+                  <p className={`${FONT} text-[11px] text-[#68849A] mt-0.5`}>
                     {formatDateDisplay(journeyDate)} at {journeyTime}
                   </p>
                 </div>
                 <span
                   data-testid="available-pill"
-                  className="bg-[#ecfdf5] border border-[#a7f3d0] text-[#059669] font-bold text-[12px] px-3 py-1 rounded-md"
+                  className="bg-[#DCF5FF] border border-[#05C1F4] text-[#022B4F] font-bold text-[12px] px-3 py-1 rounded-md"
                 >
                   Available
                 </span>
@@ -422,7 +422,7 @@ export default function AvailabilityPage() {
                   type="button"
                   onClick={handleChangeDateTime}
                   data-testid="change-datetime-btn"
-                  className={`${FONT} w-full h-11 rounded-xl border border-[#0b2341] bg-white text-[#0b2341] font-bold text-[13px] hover:bg-[#f1f5f9] cursor-pointer flex items-center justify-center gap-2 shadow-xs transition-colors`}
+                  className={`${FONT} w-full h-11 rounded-xl border border-[#022B4F] bg-white text-[#022B4F] font-bold text-[13px] hover:bg-[#F4F8FA] cursor-pointer flex items-center justify-center gap-2 shadow-xs transition-colors`}
                 >
                   <Icon name="calendar" size={16} /> Change Date or Time
                 </button>
@@ -431,7 +431,7 @@ export default function AvailabilityPage() {
                   type="button"
                   onClick={handleChangeVehicleSize}
                   data-testid="change-vehicle-btn"
-                  className={`${FONT} w-full h-11 rounded-xl border border-[#0b2341] bg-white text-[#0b2341] font-bold text-[13px] hover:bg-[#f1f5f9] cursor-pointer flex items-center justify-center gap-2 shadow-xs transition-colors`}
+                  className={`${FONT} w-full h-11 rounded-xl border border-[#022B4F] bg-white text-[#022B4F] font-bold text-[13px] hover:bg-[#F4F8FA] cursor-pointer flex items-center justify-center gap-2 shadow-xs transition-colors`}
                 >
                   <Icon name="car" size={16} /> Change Vehicle Size
                 </button>
@@ -440,7 +440,7 @@ export default function AvailabilityPage() {
                   type="button"
                   onClick={handleChangeDateTime}
                   data-testid="back-to-journey-link"
-                  className={`${FONT} w-full py-1 text-center text-[12px] font-medium text-[#64748b] hover:text-[#0b2341] cursor-pointer`}
+                  className={`${FONT} w-full py-1 text-center text-[12px] font-medium text-[#68849A] hover:text-[#022B4F] cursor-pointer`}
                 >
                   ← Back to Journey Details
                 </button>
@@ -451,12 +451,12 @@ export default function AvailabilityPage() {
           {/* STATE 3: UNAVAILABLE (Screen 1A — Vehicle Unavailable) */}
           {status === "UNAVAILABLE" && (
             <section
-              className="bg-white border border-[#cbd5e1] rounded-[12px] p-5 flex flex-col items-center gap-4 shadow-2xs"
+              className="bg-white border border-[#8999A6] rounded-[12px] p-5 flex flex-col items-center gap-4 shadow-2xs"
               data-testid="unavailable-state-card"
             >
               {/* Red Exclamation Circle */}
               <div className="size-16 rounded-full bg-[#fff1f2] border border-[#fecdd3] flex items-center justify-center">
-                <div className="size-11 rounded-full bg-[#ffe4e6] flex items-center justify-center text-[#e11d48]">
+                <div className="size-11 rounded-full bg-[#ffe4e6] flex items-center justify-center text-[#FA0702]">
                   <Icon name="alert" size={24} strokeWidth={2.5} />
                 </div>
               </div>
@@ -464,29 +464,29 @@ export default function AvailabilityPage() {
               {/* Status Pill Badge */}
               <div
                 data-testid="vehicle-unavailable-badge"
-                className="bg-[#fff1f2] border border-[#fecdd3] text-[#e11d48] text-[12px] font-bold px-3.5 py-1 rounded-full flex items-center gap-1.5"
+                className="bg-[#fff1f2] border border-[#fecdd3] text-[#FA0702] text-[12px] font-bold px-3.5 py-1 rounded-full flex items-center gap-1.5"
               >
-                <span className="size-2 rounded-full bg-[#e11d48]" />
+                <span className="size-2 rounded-full bg-[#FA0702]" />
                 VEHICLE UNAVAILABLE
               </div>
 
               {/* Title & Subtext */}
               <div className="text-center flex flex-col items-center gap-1">
-                <h2 className={`${FONT} text-[18px] font-bold text-[#0b2341]`}>
+                <h2 className={`${FONT} text-[18px] font-bold text-[#022B4F]`}>
                   No {fleetTitle} Available
                 </h2>
-                <p className={`${FONT} text-[12px] text-[#475569] leading-relaxed max-w-[280px]`}>
+                <p className={`${FONT} text-[12px] text-[#506B80] leading-relaxed max-w-[280px]`}>
                   No suitable {fleetTitle} is available for your selected journey date and time. Please change your date or time and check again.
                 </p>
               </div>
 
               {/* Detail Box */}
-              <div className="w-full bg-[#f8fafc] border border-[#e2e8f0] rounded-[10px] p-3 flex items-center justify-between">
+              <div className="w-full bg-[#F4F8FA] border border-[#D5E2ED] rounded-[10px] p-3 flex items-center justify-between">
                 <div>
-                  <p className={`${FONT} text-[13px] font-bold text-[#1e293b]`}>
+                  <p className={`${FONT} text-[13px] font-bold text-[#022B4F]`}>
                     {fleetTitle} — {passengerCount} passengers
                   </p>
-                  <p className={`${FONT} text-[11px] text-[#64748b] mt-0.5`}>
+                  <p className={`${FONT} text-[11px] text-[#68849A] mt-0.5`}>
                     {formatDateDisplay(journeyDate)} at {journeyTime}
                   </p>
                 </div>
@@ -504,7 +504,7 @@ export default function AvailabilityPage() {
                   type="button"
                   onClick={handleChangeDateTime}
                   data-testid="change-datetime-btn"
-                  className={`${FONT} w-full h-11 rounded-xl bg-[#0b2341] text-white font-bold text-[13px] hover:bg-[#13335a] cursor-pointer flex items-center justify-center gap-2 shadow-xs transition-colors`}
+                  className={`${FONT} w-full h-11 rounded-xl bg-[#63B3FF] text-white font-bold text-[13px] hover:bg-[#3F84C4] cursor-pointer flex items-center justify-center gap-2 shadow-xs transition-colors`}
                 >
                   <Icon name="calendar" size={16} /> Change Date or Time
                 </button>
@@ -513,7 +513,7 @@ export default function AvailabilityPage() {
                   type="button"
                   onClick={handleChangeVehicleSize}
                   data-testid="change-vehicle-btn"
-                  className={`${FONT} w-full h-11 rounded-xl border border-[#0b2341] bg-white text-[#0b2341] font-bold text-[13px] hover:bg-[#f1f5f9] cursor-pointer flex items-center justify-center gap-2 shadow-xs transition-colors`}
+                  className={`${FONT} w-full h-11 rounded-xl border border-[#022B4F] bg-white text-[#022B4F] font-bold text-[13px] hover:bg-[#F4F8FA] cursor-pointer flex items-center justify-center gap-2 shadow-xs transition-colors`}
                 >
                   <Icon name="car" size={16} /> Change Vehicle Size
                 </button>
@@ -522,7 +522,7 @@ export default function AvailabilityPage() {
                   type="button"
                   onClick={handleChangeDateTime}
                   data-testid="back-to-journey-link"
-                  className={`${FONT} w-full py-1 text-center text-[12px] font-medium text-[#64748b] hover:text-[#0b2341] cursor-pointer`}
+                  className={`${FONT} w-full py-1 text-center text-[12px] font-medium text-[#68849A] hover:text-[#022B4F] cursor-pointer`}
                 >
                   ← Back to Journey Details
                 </button>

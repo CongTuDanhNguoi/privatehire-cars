@@ -11,7 +11,7 @@ interface MobileFrameProps {
 
 export default function MobileFrame({ children, width = 390, height, minHeight = 844, className = "" }: MobileFrameProps) {
   return (
-    <div className="min-h-screen bg-[#f1f5f9] sm:py-8">
+    <div className="min-h-screen bg-[#F4F8FA] sm:py-8">
       <div
         className={`relative mx-auto w-full ${className}`}
         style={{ maxWidth: width, height, minHeight: height ? undefined : minHeight }}

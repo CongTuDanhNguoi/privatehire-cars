@@ -24,14 +24,14 @@ export default function RegistrationCompletePage() {
   return (
     <MobileFrame>
       <div
-        className="flex min-h-[844px] flex-col bg-[#f8fafc] shadow-[0px_20px_25px_-5px_rgba(0,0,0,0.1),0px_8px_10px_-6px_rgba(0,0,0,0.1)]"
+        className="flex min-h-[844px] flex-col bg-[#F4F8FA] shadow-[0px_20px_25px_-5px_rgba(0,0,0,0.1),0px_8px_10px_-6px_rgba(0,0,0,0.1)]"
         data-testid="registration-complete-page"
       >
-        <header className="flex h-[57px] items-center justify-between border-b border-[#f1f5f9] bg-white px-4">
+        <header className="flex h-[57px] items-center justify-between border-b border-[#F4F8FA] bg-white px-4">
           <span className="w-[51px]" />
           <div className="flex items-center gap-1.5">
             <img src={logo} alt="PrivateHire Cars" className="h-7 w-[54px] rounded object-cover" />
-            <h1 className={`${FONT} text-[16px] leading-6 font-bold text-[#0f172a]`}>
+            <h1 className={`${FONT} text-[16px] leading-6 font-bold text-[#022B4F]`}>
               Registration Complete
             </h1>
           </div>
@@ -40,25 +40,25 @@ export default function RegistrationCompletePage() {
 
         <main className="flex flex-1 flex-col justify-between px-4 pt-8 pb-4">
           <div className="flex flex-col items-center">
-            <div className="flex size-16 items-center justify-center rounded-full bg-[#059669] text-white shadow-[0px_4px_6px_-1px_rgba(0,0,0,0.1)]">
+            <div className="flex size-16 items-center justify-center rounded-full bg-[#05C1F4] text-white shadow-[0px_4px_6px_-1px_rgba(0,0,0,0.1)]">
               <Icon name="check" size={32} strokeWidth={2.5} />
             </div>
-            <h2 className={`${FONT} pt-4 text-center text-[22px] leading-8 font-bold text-[#0f172a]`}>
+            <h2 className={`${FONT} pt-4 text-center text-[22px] leading-8 font-bold text-[#022B4F]`}>
               Account Created Successfully
             </h2>
-            <p className={`${FONT} px-3 pt-2 text-center text-[15px] leading-[26px] text-[#475569]`}>
+            <p className={`${FONT} px-3 pt-2 text-center text-[15px] leading-[26px] text-[#506B80]`}>
               Your PrivateHire Cars account has been created successfully. Please log in with your credentials to continue.
             </p>
 
-            <div className="mt-6 w-full rounded-xl border border-[#e2e8f0] bg-white p-[17px] shadow-[0px_1px_2px_0px_rgba(0,0,0,0.05)]">
-              <p className={`${FONT} flex items-center gap-2 text-[12px] font-bold tracking-[0.6px] text-[#334155] uppercase`}>
-                <span className="text-[#2563eb]"><Icon name="mail" size={16} /></span>
+            <div className="mt-6 w-full rounded-xl border border-[#D5E2ED] bg-white p-[17px] shadow-[0px_1px_2px_0px_rgba(0,0,0,0.05)]">
+              <p className={`${FONT} flex items-center gap-2 text-[12px] font-bold tracking-[0.6px] text-[#3F5D75] uppercase`}>
+                <span className="text-[#63B3FF]"><Icon name="mail" size={16} /></span>
                 Confirmation email sent
               </p>
-              <p data-testid="registered-email" className={`${FONT} pt-2 text-[14px] leading-5 font-semibold text-[#0f172a]`}>
+              <p data-testid="registered-email" className={`${FONT} pt-2 text-[14px] leading-5 font-semibold text-[#022B4F]`}>
                 {email}
               </p>
-              <p className={`${FONT} pt-2 text-[11px] leading-[18px] text-[#64748b]`}>
+              <p className={`${FONT} pt-2 text-[11px] leading-[18px] text-[#68849A]`}>
                 A confirmation email has been simulated for this prototype. Email activation is not required.
               </p>
             </div>
@@ -69,7 +69,7 @@ export default function RegistrationCompletePage() {
               type="button"
               onClick={() => navigate("/login", { replace: true, state: { email } })}
               data-testid="go-to-login"
-              className={`${FONT} flex h-[52px] w-full cursor-pointer items-center justify-center gap-2 rounded-xl bg-[#0b2341] text-[16px] font-semibold text-white hover:bg-[#13335a] transition-colors`}
+              className={`${FONT} flex h-[52px] w-full cursor-pointer items-center justify-center gap-2 rounded-xl bg-[#63B3FF] text-[16px] font-semibold text-white hover:bg-[#3F84C4] transition-colors`}
             >
               Go to Login <span aria-hidden="true">→</span>
             </button>
@@ -77,7 +77,7 @@ export default function RegistrationCompletePage() {
               type="button"
               onClick={() => navigate("/", { replace: true })}
               data-testid="back-to-welcome"
-              className={`${FONT} h-[54px] w-full cursor-pointer rounded-xl border border-[#cbd5e1] bg-white text-[16px] font-semibold text-[#0f172a] hover:bg-[#f1f5f9] transition-colors`}
+              className={`${FONT} h-[54px] w-full cursor-pointer rounded-xl border border-[#8999A6] bg-white text-[16px] font-semibold text-[#022B4F] hover:bg-[#F4F8FA] transition-colors`}
             >
               Back to Welcome
             </button>

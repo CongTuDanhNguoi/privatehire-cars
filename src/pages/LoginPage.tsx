@@ -26,15 +26,15 @@ const imgErrorIcon = `${assetPathPrefix2A}/1f471.svg`;
 const assetPathPrefix2 = "/figma-assets/2f6eeb28-b586-4cd5-8d93-ea1ca0e3edfc";
 const imgAlertIcon = `${assetPathPrefix2}/97beb.svg`;
 
-const FONT = "font-['Plus_Jakarta_Sans',sans-serif]";
+const FONT = "font-['Inter',sans-serif]";
 
 // Khung ô nhập: bình thường (Screen 1) / lỗi (Screen 2A)
 const boxClass = (hasError: boolean) =>
   `bg-white border-solid content-stretch flex flex-col items-start overflow-clip relative rounded-[12px] shadow-[0px_1px_2px_0px_rgba(0,0,0,0.05)] shrink-0 w-full ${
-    hasError ? "border-2 border-[#ef4444] p-[2px]" : "border border-[#cbd5e1] p-px"
+    hasError ? "border-2 border-[#FA0702] p-[2px]" : "border border-[#8999A6] p-px"
   }`;
 
-const inputClass = `${FONT} font-medium w-full bg-transparent outline-none text-[#0f172a] text-[14px] leading-[normal] placeholder:text-[#94a3b8]`;
+const inputClass = `${FONT} font-medium w-full bg-transparent outline-none text-[#022B4F] text-[14px] leading-[normal] placeholder:text-[#8999A6]`;
 
 // Câu lỗi dưới ô (Screen 2A, node 6:923 / 6:941)
 function FieldError({ id, message }: { id: string; message?: string }) {
@@ -42,7 +42,7 @@ function FieldError({ id, message }: { id: string; message?: string }) {
   return (
     <div className="content-stretch flex items-center relative shrink-0 w-full">
       <div className="content-stretch flex flex-[1_0_0] flex-col items-start min-w-px relative">
-        <div className={`[word-break:break-word] flex flex-col ${FONT} font-medium justify-center leading-[0] relative shrink-0 text-[#dc2626] text-[12px] w-full`}>
+        <div className={`[word-break:break-word] flex flex-col ${FONT} font-medium justify-center leading-[0] relative shrink-0 text-[#FA0702] text-[12px] w-full`}>
           <p id={id} className="leading-[16px]">{message}</p>
         </div>
       </div>
@@ -105,7 +105,7 @@ export default function LoginPage() {
   const goBack = () => navigate("/");
 
   return (
-    <div className="min-h-screen bg-[#f1f5f9] py-0 sm:py-10">
+    <div className="min-h-screen bg-[#F4F8FA] py-0 sm:py-10">
       <div className="mx-auto w-full max-w-[390px] min-h-[884px] flex">
         <div className="border border-[rgba(226,232,240,0.8)] border-solid content-stretch flex flex-col items-start p-px relative shadow-[0px_20px_25px_-5px_rgba(0,0,0,0.1),0px_8px_10px_-6px_rgba(0,0,0,0.1)] w-full" data-node-id="6:820" style={{ backgroundImage: "linear-gradient(90deg, rgb(255, 255, 255) 0%, rgb(255, 255, 255) 100%), linear-gradient(90deg, rgb(241, 245, 249) 0%, rgb(241, 245, 249) 100%), linear-gradient(90deg, rgb(255, 255, 255) 0%, rgb(255, 255, 255) 100%)" }} data-name="Screen 1 — Normal Login">
           <div className="bg-white border-[rgba(241,245,249,0.8)] border-b border-solid relative shrink-0 w-full" data-node-id="6:821" data-name="Header - TopBarNavigation">
@@ -116,7 +116,7 @@ export default function LoginPage() {
                     <img alt="" className="absolute block inset-0 max-w-none size-full" src={imgSvg} />
                   </div>
                   <div className="content-stretch flex flex-col items-start relative shrink-0" data-node-id="6:825" data-name="Container">
-                    <div className={`[word-break:break-word] flex flex-col ${FONT} font-semibold justify-center leading-[0] relative shrink-0 text-[#475569] text-[14px] whitespace-nowrap`} data-node-id="6:826">
+                    <div className={`[word-break:break-word] flex flex-col ${FONT} font-semibold justify-center leading-[0] relative shrink-0 text-[#506B80] text-[14px] whitespace-nowrap`} data-node-id="6:826">
                       <p className="leading-[20px]">Back</p>
                     </div>
                   </div>
@@ -124,14 +124,14 @@ export default function LoginPage() {
               </button>
               <div className="relative shrink-0" data-node-id="6:827" data-name="Page Title Indicator">
                 <div className="bg-clip-padding border-0 border-[transparent] border-solid content-stretch flex flex-col items-start relative size-full">
-                  <div className={`[word-break:break-word] flex flex-col ${FONT} font-bold justify-center leading-[0] relative shrink-0 text-[#94a3b8] text-[12px] tracking-[1.2px] uppercase whitespace-nowrap`} data-node-id="6:828">
+                  <div className={`[word-break:break-word] flex flex-col ${FONT} font-bold justify-center leading-[0] relative shrink-0 text-[#8999A6] text-[12px] tracking-[1.2px] uppercase whitespace-nowrap`} data-node-id="6:828">
                     <p className="leading-[16px]">LOG IN</p>
                   </div>
                 </div>
               </div>
               <button type="button" onClick={() => navigate("/register")} className="relative shrink-0 cursor-pointer" data-node-id="6:829" data-name="Register Link">
                 <div className="bg-clip-padding border-0 border-[transparent] border-solid content-stretch flex flex-col items-start relative size-full">
-                  <div className={`[word-break:break-word] flex flex-col ${FONT} font-bold justify-center leading-[0] relative shrink-0 text-[#0284c7] text-[14px] whitespace-nowrap`} data-node-id="6:830">
+                  <div className={`[word-break:break-word] flex flex-col ${FONT} font-bold justify-center leading-[0] relative shrink-0 text-[#05C1F4] text-[14px] whitespace-nowrap`} data-node-id="6:830">
                     <p className="leading-[20px]">Register</p>
                   </div>
                 </div>
@@ -151,12 +151,12 @@ export default function LoginPage() {
                       </div>
                     </div>
                   </div>
-                  <div className={`[word-break:break-word] flex flex-col ${FONT} font-bold justify-center leading-[0] relative shrink-0 text-[#0b2341] text-[24px] text-center tracking-[-0.6px] whitespace-nowrap`} data-node-id="6:837">
+                  <div className={`[word-break:break-word] flex flex-col ${FONT} font-bold justify-center leading-[0] relative shrink-0 text-[#022B4F] text-[24px] text-center tracking-[-0.6px] whitespace-nowrap`} data-node-id="6:837">
                     <h1 className="leading-[32px]">Log In</h1>
                   </div>
                   <div className="content-stretch flex flex-col items-start pt-[4px] relative shrink-0" data-node-id="6:838" data-name="Margin">
                     <div className="content-stretch flex flex-col items-center relative shrink-0" data-node-id="6:839" data-name="Container">
-                      <div className={`[word-break:break-word] flex flex-col ${FONT} font-normal justify-center leading-[0] relative shrink-0 text-[#64748b] text-[14px] text-center whitespace-nowrap`} data-node-id="6:840">
+                      <div className={`[word-break:break-word] flex flex-col ${FONT} font-normal justify-center leading-[0] relative shrink-0 text-[#68849A] text-[14px] text-center whitespace-nowrap`} data-node-id="6:840">
                         <p className="leading-[20px]">Customer Account Login</p>
                       </div>
                     </div>
@@ -184,15 +184,15 @@ export default function LoginPage() {
                   <div className="content-stretch flex flex-col gap-[6px] items-start relative shrink-0 w-full" data-node-id="6:842" data-name="Email Address Input Field">
                     <div className="content-stretch flex items-center justify-between relative shrink-0 w-full" data-node-id="6:843" data-name="Container">
                       <div className="content-stretch flex flex-col items-start relative shrink-0" data-node-id="6:844" data-name="Label">
-                        <div className={`[word-break:break-word] flex flex-col ${FONT} font-bold justify-center leading-[0] relative shrink-0 text-[#1e293b] text-[12px] whitespace-nowrap`} data-node-id="6:845">
+                        <div className={`[word-break:break-word] flex flex-col ${FONT} font-bold justify-center leading-[0] relative shrink-0 text-[#022B4F] text-[12px] whitespace-nowrap`} data-node-id="6:845">
                           <label htmlFor="email">
                             <span className="leading-[16px]">{`Email Address `}</span>
-                            <span className={`[word-break:break-word] ${FONT} font-bold leading-[16px] text-[#ef4444]`}>*</span>
+                            <span className={`[word-break:break-word] ${FONT} font-bold leading-[16px] text-[#FA0702]`}>*</span>
                           </label>
                         </div>
                       </div>
                       <div className="h-[16.5px] relative shrink-0 w-[47.88px]" data-node-id="6:846" data-name="Container">
-                        <div className={`-translate-y-1/2 [word-break:break-word] absolute flex flex-col ${FONT} font-medium justify-center leading-[0] left-0 text-[#94a3b8] text-[11px] top-[7.5px] whitespace-nowrap`} data-node-id="6:847">
+                        <div className={`-translate-y-1/2 [word-break:break-word] absolute flex flex-col ${FONT} font-medium justify-center leading-[0] left-0 text-[#8999A6] text-[11px] top-[7.5px] whitespace-nowrap`} data-node-id="6:847">
                           <p className="leading-[16.5px]">Required</p>
                         </div>
                       </div>
@@ -243,15 +243,15 @@ export default function LoginPage() {
                   <div className="content-stretch flex flex-col gap-[6px] items-start pb-[8px] relative shrink-0 w-full" data-node-id="6:855" data-name="Password Input Field">
                     <div className="content-stretch flex items-center justify-between relative shrink-0 w-full" data-node-id="6:856" data-name="Container">
                       <div className="content-stretch flex flex-col items-start relative shrink-0" data-node-id="6:857" data-name="Label">
-                        <div className={`[word-break:break-word] flex flex-col ${FONT} font-bold justify-center leading-[0] relative shrink-0 text-[#1e293b] text-[12px] whitespace-nowrap`} data-node-id="6:858">
+                        <div className={`[word-break:break-word] flex flex-col ${FONT} font-bold justify-center leading-[0] relative shrink-0 text-[#022B4F] text-[12px] whitespace-nowrap`} data-node-id="6:858">
                           <label htmlFor="password">
                             <span className="leading-[16px]">{`Password `}</span>
-                            <span className={`[word-break:break-word] ${FONT} font-bold leading-[16px] text-[#ef4444]`}>*</span>
+                            <span className={`[word-break:break-word] ${FONT} font-bold leading-[16px] text-[#FA0702]`}>*</span>
                           </label>
                         </div>
                       </div>
                       <div className="h-[16.5px] relative shrink-0 w-[47.88px]" data-node-id="6:859" data-name="Container">
-                        <div className={`-translate-y-1/2 [word-break:break-word] absolute flex flex-col ${FONT} font-medium justify-center leading-[0] left-0 text-[#94a3b8] text-[11px] top-[7.5px] whitespace-nowrap`} data-node-id="6:860">
+                        <div className={`-translate-y-1/2 [word-break:break-word] absolute flex flex-col ${FONT} font-medium justify-center leading-[0] left-0 text-[#8999A6] text-[11px] top-[7.5px] whitespace-nowrap`} data-node-id="6:860">
                           <p className="leading-[16.5px]">Required</p>
                         </div>
                       </div>
@@ -293,7 +293,7 @@ export default function LoginPage() {
                         data-name="Button - Toggle password visibility"
                       >
                         <div className="bg-clip-padding border-0 border-[transparent] border-solid content-stretch flex items-center justify-center pb-[16.5px] pr-[14px] pt-[15.5px] relative size-full">
-                          <div className={`[word-break:break-word] flex flex-col ${FONT} font-bold justify-center leading-[0] relative shrink-0 text-[#64748b] text-[12px] text-center tracking-[0.6px] whitespace-nowrap`} data-node-id="6:869">
+                          <div className={`[word-break:break-word] flex flex-col ${FONT} font-bold justify-center leading-[0] relative shrink-0 text-[#68849A] text-[12px] text-center tracking-[0.6px] whitespace-nowrap`} data-node-id="6:869">
                             <p className="leading-[16px]">{showPassword ? "HIDE" : "SHOW"}</p>
                           </div>
                         </div>
@@ -303,14 +303,14 @@ export default function LoginPage() {
                     <div className="content-stretch flex items-start justify-end pt-[4px] relative shrink-0 w-full" data-node-id="6:870" data-name="Forgot Password Link">
                       {/* Figma chưa có màn Forgot Password -> link chưa dẫn đi đâu */}
                       <button type="button" className="content-stretch flex flex-col items-start relative self-stretch shrink-0 cursor-pointer" data-node-id="6:871" data-name="Link">
-                        <div className={`[word-break:break-word] flex flex-col ${FONT} font-semibold justify-center leading-[0] relative shrink-0 text-[#0284c7] text-[12px] whitespace-nowrap`} data-node-id="6:872">
+                        <div className={`[word-break:break-word] flex flex-col ${FONT} font-semibold justify-center leading-[0] relative shrink-0 text-[#05C1F4] text-[12px] whitespace-nowrap`} data-node-id="6:872">
                           <p className="leading-[16px]">Forgot Password?</p>
                         </div>
                       </button>
                     </div>
                   </div>
 
-                  <button type="submit" disabled={submitting} className="bg-[#0b2341] content-stretch flex gap-[8.01px] items-center justify-center px-[16px] py-[14px] relative rounded-[12px] shrink-0 w-full cursor-pointer disabled:cursor-wait" data-node-id="6:873" data-name="Primary Submit Button → Button">
+                  <button type="submit" disabled={submitting} className="bg-[#63B3FF] content-stretch flex gap-[8.01px] items-center justify-center px-[16px] py-[14px] relative rounded-[12px] shrink-0 w-full cursor-pointer disabled:cursor-wait" data-node-id="6:873" data-name="Primary Submit Button → Button">
                     <div className="absolute bg-[rgba(255,255,255,0)] inset-0 rounded-[12px] shadow-[0px_4px_6px_-1px_rgba(0,0,0,0.1),0px_2px_4px_-2px_rgba(0,0,0,0.1)]" data-node-id="6:874" data-name="Button:shadow" />
                     <div className="content-stretch flex flex-col items-center relative shrink-0" data-node-id="6:875" data-name="Container">
                       <div className={`[word-break:break-word] flex flex-col ${FONT} font-semibold justify-center leading-[0] relative shrink-0 text-[16px] text-center text-white whitespace-nowrap`} data-node-id="6:876">
@@ -325,10 +325,10 @@ export default function LoginPage() {
               </div>
               <div className="content-stretch flex flex-col items-start pt-[24px] relative shrink-0 w-full" data-node-id="6:879" data-name="BottomNavigationFooter:margin">
                 <div className="[word-break:break-word] content-stretch flex gap-[4px] items-start justify-center leading-[0] relative shrink-0 text-[14px] text-center w-full whitespace-nowrap" data-node-id="6:880" data-name="BottomNavigationFooter → Register redirect">
-                  <div className={`flex flex-col ${FONT} font-normal justify-center relative shrink-0 text-[#475569]`} data-node-id="6:881">
+                  <div className={`flex flex-col ${FONT} font-normal justify-center relative shrink-0 text-[#506B80]`} data-node-id="6:881">
                     <p className="leading-[20px]">{`Don't have an account? `}</p>
                   </div>
-                  <button type="button" onClick={() => navigate("/register")} className={`flex flex-col ${FONT} font-bold justify-center relative shrink-0 text-[#0284c7] cursor-pointer`} data-node-id="6:882">
+                  <button type="button" onClick={() => navigate("/register")} className={`flex flex-col ${FONT} font-bold justify-center relative shrink-0 text-[#05C1F4] cursor-pointer`} data-node-id="6:882">
                     <p className="leading-[20px]">Register / Sign Up</p>
                   </button>
                 </div>

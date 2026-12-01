@@ -27,7 +27,7 @@ export default function BottomNav({ active }: { active: Tab }) {
                 aria-current={isActive ? "page" : undefined}
                 onClick={() => tab.to && navigate(tab.to)}
                 className={`flex w-14 cursor-pointer flex-col items-center font-['Liberation_Sans',Arial,sans-serif] text-[10px] leading-[15px] tracking-[-0.25px] ${
-                  isActive ? "font-bold text-[#2563eb]" : "text-[#94a3b8]"
+                  isActive ? "font-bold text-[#63B3FF]" : "text-[#8999A6]"
                 } ${tab.to ? "" : "cursor-default"}`}
               >
                 <span className="pb-1">

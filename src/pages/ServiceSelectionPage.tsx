@@ -28,22 +28,22 @@ export default function ServiceSelectionPage() {
     <MobileFrame>
       <div className="relative flex min-h-[844px] flex-col bg-white shadow-[0px_20px_25px_-5px_rgba(0,0,0,0.1),0px_8px_10px_-6px_rgba(0,0,0,0.1)]">
         {/* Thanh điều hướng (cùng kiểu "Screen Navigation" của Journey Details) */}
-        <header className="flex items-center justify-between border-b border-[#f1f5f9] bg-white px-5 pt-[10px] pb-[9px]">
+        <header className="flex items-center justify-between border-b border-[#F4F8FA] bg-white px-5 pt-[10px] pb-[9px]">
           <button
             type="button"
             onClick={() => navigate("/home")}
             aria-label="Back to Home"
-            className="flex size-9 cursor-pointer items-center justify-center rounded-full text-[#0b2341] hover:bg-[#f1f5f9]"
+            className="flex size-9 cursor-pointer items-center justify-center rounded-full text-[#022B4F] hover:bg-[#F4F8FA]"
           >
             <Icon name="chevronLeft" size={20} />
           </button>
-          <p className={`${FONT} text-[16px] font-bold tracking-[-0.4px] text-[#0b2341]`}>Book a Ride</p>
+          <p className={`${FONT} text-[16px] font-bold tracking-[-0.4px] text-[#022B4F]`}>Book a Ride</p>
           <span className="size-9" />
         </header>
 
         <main className="flex-1 px-5 pt-5 pb-28">
-          <h1 className={`${FONT} text-[22px] leading-7 font-bold tracking-[-0.4px] text-[#0f172a]`}>Choose your travel mode</h1>
-          <p className={`${FONT} pt-2 text-[14px] leading-[22px] text-[#64748b]`}>
+          <h1 className={`${FONT} text-[28px] leading-9 font-bold tracking-[-0.4px] text-[#022B4F]`}>Choose your travel mode</h1>
+          <p className={`${FONT} pt-2 text-[16px] leading-6 text-[#506B80]`}>
             Select a tailored transport tier for your schedule and route preferences.
           </p>
 
@@ -60,13 +60,13 @@ export default function ServiceSelectionPage() {
                   onClick={() => setPending(service.id)}
                   className={`relative flex min-h-[152px] cursor-pointer flex-col items-start rounded-[14px] p-[14px] text-left transition-colors ${
                     selected
-                      ? "border-2 border-[#0b2341] bg-[#eff6ff] p-[13px]"
-                      : "border border-[#e2e8f0] bg-white hover:border-[#cbd5e1]"
+                      ? "border-2 border-[#05C1F4] bg-[#DCF5FF] p-[13px]"
+                      : "border border-[#D5E2ED] bg-white hover:border-[#8999A6]"
                   }`}
                 >
                   <span
                     className={`flex size-10 items-center justify-center rounded-[10px] ${
-                      selected ? "bg-[#0b2341] text-white" : "bg-[#eff6ff] text-[#0b2341]"
+                      selected ? "bg-[#05C1F4] text-white" : "bg-[#DCF5FF] text-[#022B4F]"
                     }`}
                   >
                     <Icon name={service.icon} size={20} strokeWidth={1.8} />
@@ -74,13 +74,16 @@ export default function ServiceSelectionPage() {
                   <span
                     aria-hidden="true"
                     className={`absolute top-[14px] right-[14px] flex size-5 items-center justify-center rounded-full ${
-                      selected ? "bg-[#0b2341] text-white" : "border-2 border-[#cbd5e1] bg-white"
+                      selected ? "bg-[#05C1F4] text-white" : "border-2 border-[#8999A6] bg-white"
                     }`}
                   >
                     {selected && <Icon name="check" size={12} strokeWidth={3} />}
                   </span>
-                  <span className={`${FONT} pt-6 text-[14px] leading-5 font-bold text-[#0f172a]`}>{service.title}</span>
-                  <span className={`${FONT} pt-1 text-[11px] leading-4 text-[#64748b]`}>{service.description}</span>
+                  <span className={`${FONT} pt-6 text-[16px] leading-5 font-bold text-[#022B4F]`}>{service.title}</span>
+                  <span className={`${FONT} pt-1 text-[12px] leading-4 text-[#506B80]`}>{service.description}</span>
+                  <span className={`${FONT} mt-auto pt-3 text-[12px] font-semibold ${selected ? "text-[#05C1F4]" : "text-[#506B80]"}`}>
+                    {selected ? "Selected" : "Tap to select"}
+                  </span>
                 </button>
               );
             })}
@@ -94,8 +97,8 @@ export default function ServiceSelectionPage() {
             data-testid="continue"
             disabled={!pending}
             onClick={onContinue}
-            className={`${FONT} flex h-12 w-full items-center justify-center gap-2 rounded-xl text-[15px] font-semibold transition-colors ${
-              pending ? "cursor-pointer bg-[#0b2341] text-white" : "cursor-not-allowed bg-[#e2e8f0] text-[#94a3b8]"
+            className={`${FONT} flex h-12 w-full items-center justify-center gap-2 rounded-xl text-[16px] font-semibold transition-colors ${
+              pending ? "cursor-pointer bg-[#63B3FF] text-[#022B4F] hover:bg-[#3F84C4] hover:text-white active:bg-[#3F84C4]" : "cursor-not-allowed bg-[#D5E2ED] text-[#8999A6]"
             }`}
           >
             Continue <Icon name="arrowRight" size={18} />

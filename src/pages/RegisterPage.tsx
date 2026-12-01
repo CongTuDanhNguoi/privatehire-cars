@@ -47,8 +47,8 @@ function Field({ name, label, value, error, type = "text", inputMode, autoComple
   const padRight = trailing || (hasError && showErrorIcon) ? "pr-10" : "pr-[15px]";
   return (
     <div className="flex w-full flex-col">
-      <label htmlFor={name} className={`${FONT} pb-1 text-[12px] leading-4 font-semibold text-[#1e293b]`}>
-        {label} <span className="text-[#ef4444]">*</span>
+      <label htmlFor={name} className={`${FONT} pb-1 text-[12px] leading-4 font-semibold text-[#022B4F]`}>
+        {label} <span className="text-[#FA0702]">*</span>
       </label>
       <div className="relative w-full">
         <input
@@ -65,19 +65,19 @@ function Field({ name, label, value, error, type = "text", inputMode, autoComple
           onBlur={onBlur}
           aria-invalid={hasError}
           aria-describedby={hasError ? errorId : undefined}
-          className={`${FONT} block h-11 w-full rounded-lg bg-white pl-[15px] ${padRight} text-[14px] text-[#0f172a] outline-none placeholder:text-[#94a3b8] ${
-            hasError ? "border-2 border-[#ef4444]" : "border border-[#cbd5e1] focus:border-[#0b2341]"
+          className={`${FONT} block h-11 w-full rounded-lg bg-white pl-[15px] ${padRight} text-[14px] text-[#022B4F] outline-none placeholder:text-[#8999A6] ${
+            hasError ? "border-2 border-[#FA0702]" : "border border-[#8999A6] focus:border-[#3F84C4]"
           }`}
         />
         {hasError && showErrorIcon && !trailing && (
-          <span className="pointer-events-none absolute inset-y-0 right-3 flex items-center text-[#ef4444]">
+          <span className="pointer-events-none absolute inset-y-0 right-3 flex items-center text-[#FA0702]">
             <Icon name="alert" size={20} />
           </span>
         )}
         {trailing && <span className="absolute inset-y-0 right-2 flex items-center">{trailing}</span>}
       </div>
       {hasError && (
-        <p id={errorId} role="alert" className={`${FONT} pt-1 text-[11px] leading-[15px] text-[#dc2626]`}>
+        <p id={errorId} role="alert" className={`${FONT} pt-1 text-[11px] leading-[15px] text-[#FA0702]`}>
           {error}
         </p>
       )}
@@ -87,14 +87,14 @@ function Field({ name, label, value, error, type = "text", inputMode, autoComple
 
 function SectionTitle({ title, icon, requiredNote }: { title: string; icon?: IconName; requiredNote?: boolean }) {
   return (
-    <div className="flex w-full items-center justify-between border-b border-[#e2e8f0] pb-[5px]">
-      <h2 className={`${FONT} text-[11px] leading-4 font-semibold tracking-[0.6px] text-[#64748b] uppercase`}>
+    <div className="flex w-full items-center justify-between border-b border-[#D5E2ED] pb-[5px]">
+      <h2 className={`${FONT} text-[11px] leading-4 font-semibold tracking-[0.6px] text-[#68849A] uppercase`}>
         {title}
-        {!requiredNote && <span className="text-[#ef4444]"> *</span>}
+        {!requiredNote && <span className="text-[#FA0702]"> *</span>}
       </h2>
-      {requiredNote && <span className={`${FONT} text-[10px] text-[#ef4444]`}>• Required fields</span>}
+      {requiredNote && <span className={`${FONT} text-[10px] text-[#FA0702]`}>• Required fields</span>}
       {icon && (
-        <span className="text-[#94a3b8]">
+        <span className="text-[#8999A6]">
           <Icon name={icon} size={16} strokeWidth={1.8} />
         </span>
       )}
@@ -170,7 +170,7 @@ export default function RegisterPage() {
       type="button"
       onClick={toggle}
       aria-label={shown ? `Hide ${label}` : `Show ${label}`}
-      className="flex size-7 cursor-pointer items-center justify-center text-[#94a3b8]"
+      className="flex size-7 cursor-pointer items-center justify-center text-[#8999A6]"
     >
       <Icon name={shown ? "eyeOff" : "eye"} size={16} />
     </button>
@@ -178,18 +178,18 @@ export default function RegisterPage() {
 
   return (
     <MobileFrame>
-      <div className="flex min-h-[844px] flex-col bg-[#f8fafc] shadow-[0px_20px_25px_-5px_rgba(0,0,0,0.1),0px_8px_10px_-6px_rgba(0,0,0,0.1)]">
+      <div className="flex min-h-[844px] flex-col bg-[#F4F8FA] shadow-[0px_20px_25px_-5px_rgba(0,0,0,0.1),0px_8px_10px_-6px_rgba(0,0,0,0.1)]">
         {/* Header (Figma 6:500) */}
-        <header className="flex h-[57px] items-center justify-between border-b border-[#f1f5f9] bg-white px-4">
-          <button type="button" onClick={() => navigate("/")} className={`${FONT} flex cursor-pointer items-center gap-1 text-[14px] text-[#475569]`}>
+        <header className="flex h-[57px] items-center justify-between border-b border-[#F4F8FA] bg-white px-4">
+          <button type="button" onClick={() => navigate("/")} className={`${FONT} flex cursor-pointer items-center gap-1 text-[14px] text-[#506B80]`}>
             <Icon name="chevronLeft" size={16} />
             Cancel
           </button>
           <div className="flex items-center gap-1.5">
             <img src={logo} alt="PrivateHire Cars" className="h-7 w-[54px] rounded object-cover" />
-            <h1 className={`${FONT} text-[16px] leading-6 font-bold text-[#0f172a]`}>Registration</h1>
+            <h1 className={`${FONT} text-[16px] leading-6 font-bold text-[#022B4F]`}>Registration</h1>
           </div>
-          <button type="button" onClick={() => navigate("/login")} className={`${FONT} cursor-pointer text-[14px] font-semibold text-[#0284c7]`}>
+          <button type="button" onClick={() => navigate("/login")} className={`${FONT} cursor-pointer text-[14px] font-semibold text-[#05C1F4]`}>
             Login
           </button>
         </header>
@@ -237,13 +237,13 @@ export default function RegisterPage() {
             <button
               type="submit"
               disabled={submitting}
-              className={`${FONT} flex h-12 w-full cursor-pointer items-center justify-center gap-2 rounded-xl bg-[#0b2341] text-[15px] font-medium text-white shadow-[0px_4px_6px_-1px_rgba(0,0,0,0.1),0px_2px_4px_-2px_rgba(0,0,0,0.1)] disabled:cursor-wait`}
+              className={`${FONT} flex h-12 w-full cursor-pointer items-center justify-center gap-2 rounded-xl bg-[#63B3FF] text-[15px] font-medium text-white shadow-[0px_4px_6px_-1px_rgba(0,0,0,0.1),0px_2px_4px_-2px_rgba(0,0,0,0.1)] disabled:cursor-wait`}
             >
               Create Account <span aria-hidden="true">→</span>
             </button>
-            <p className={`${FONT} text-[12px] text-[#64748b]`}>
+            <p className={`${FONT} text-[12px] text-[#68849A]`}>
               Already have an account?{" "}
-              <button type="button" onClick={() => navigate("/login")} className="cursor-pointer font-semibold text-[#0284c7]">
+              <button type="button" onClick={() => navigate("/login")} className="cursor-pointer font-semibold text-[#05C1F4]">
                 Log In
               </button>
             </p>

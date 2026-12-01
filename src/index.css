@@ -1,11 +1,68 @@
 @import "tailwindcss";
 
 @theme {
-  --font-sans: "Plus Jakarta Sans", ui-sans-serif, system-ui, sans-serif;
+  --font-sans: "Inter", ui-sans-serif, system-ui, sans-serif;
+}
+
+:root {
+  --kit-text: #022b4f;
+  --kit-border: #8999a6;
+  --kit-error: #fa0702;
+  --kit-success: #05c1f4;
+  --kit-selected: #dcf5ff;
+  --kit-primary: #63b3ff;
+  --kit-primary-pressed: #3f84c4;
+  --kit-disabled: #d5e2ed;
 }
 
 body {
   margin: 0;
   font-family: var(--font-sans);
+  color: var(--kit-text);
   -webkit-font-smoothing: antialiased;
+}
+
+button,
+input,
+select,
+textarea {
+  font-family: var(--font-sans);
+}
+
+label {
+  font-size: 14px;
+  line-height: 20px;
+}
+
+input,
+select,
+textarea {
+  font-size: 14px;
+}
+
+input:focus-visible,
+select:focus-visible,
+textarea:focus-visible {
+  outline: 2px solid var(--kit-primary-pressed);
+  outline-offset: 1px;
+}
+
+input[aria-invalid="true"]:focus-visible {
+  outline-color: var(--kit-error);
+}
+
+button:focus-visible,
+[role="radio"]:focus-visible {
+  outline: 2px solid var(--kit-primary-pressed);
+  outline-offset: 2px;
+}
+
+button[class*="bg-[#63B3FF]"]:not(:disabled):active {
+  background-color: var(--kit-primary-pressed);
+}
+
+button[class*="bg-[#63B3FF]"]:disabled {
+  background-color: var(--kit-disabled);
+  color: var(--kit-border);
+  cursor: not-allowed;
 }

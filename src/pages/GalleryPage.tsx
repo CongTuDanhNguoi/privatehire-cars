@@ -35,21 +35,21 @@ const allScreens = sections.flatMap((s) => s.screens);
 
 export function GalleryIndex() {
   return (
-    <div className="min-h-screen bg-[#f1f5f9] px-6 py-10">
+    <div className="min-h-screen bg-[#F4F8FA] px-6 py-10">
       <div className="mx-auto max-w-5xl">
-        <h1 className="text-2xl font-bold text-[#0b2341]">PrivateHire Cars — Figma screens (static)</h1>
-        <p className="mt-1 text-sm text-[#475569]">
-          Luồng chạy thật bắt đầu ở <Link to="/" className="font-bold text-[#0284c7]">trang chủ /</Link>.
+        <h1 className="text-2xl font-bold text-[#022B4F]">PrivateHire Cars — Figma screens (static)</h1>
+        <p className="mt-1 text-sm text-[#506B80]">
+          Luồng chạy thật bắt đầu ở <Link to="/" className="font-bold text-[#05C1F4]">trang chủ /</Link>.
         </p>
         {sections.map((section) => (
           <section key={section.key} className="mt-8">
-            <h2 className="text-lg font-bold text-[#0b2341]">{section.title}</h2>
+            <h2 className="text-lg font-bold text-[#022B4F]">{section.title}</h2>
             <ul className="mt-3 grid gap-2 sm:grid-cols-2 lg:grid-cols-3">
               {section.screens.map((s) => (
                 <li key={s.nodeId}>
                   <Link
                     to={`/gallery/${s.slug}`}
-                    className="block rounded-xl border border-[#cbd5e1] bg-white px-4 py-3 text-sm font-semibold text-[#1e293b] hover:border-[#0284c7]"
+                    className="block rounded-xl border border-[#8999A6] bg-white px-4 py-3 text-sm font-semibold text-[#022B4F] hover:border-[#05C1F4]"
                   >
                     {s.name}
                   </Link>
@@ -72,8 +72,8 @@ export function GalleryScreen() {
   const next = allScreens[index + 1];
   const { Component } = screen;
   return (
-    <div className="min-h-screen bg-[#f1f5f9] pb-10">
-      <nav className="sticky top-0 z-50 flex items-center justify-between gap-2 bg-[#0b2341] px-4 py-2 text-xs text-white">
+    <div className="min-h-screen bg-[#F4F8FA] pb-10">
+      <nav className="sticky top-0 z-50 flex items-center justify-between gap-2 bg-[#63B3FF] px-4 py-2 text-xs text-white">
         <Link to="/gallery" className="font-bold">☰ All screens</Link>
         <span className="truncate">{screen.name}</span>
         <span className="flex gap-3">
