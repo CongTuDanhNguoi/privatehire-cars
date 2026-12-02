@@ -129,7 +129,7 @@ async function upgradeFleetAndAvailability() {
   );
   if (cols.length === 0) {
     await conn.query(`ALTER TABLE bookings
-      ADD COLUMN journey_status ENUM('CONFIRMED','CANCELLED','COMPLETED') NOT NULL DEFAULT 'CONFIRMED' AFTER status,
+      ADD COLUMN journey_status ENUM('CONFIRMED','CANCELLED','COMPLETED') NOT NULL DEFAULT 'CONFIRMED',
       ADD COLUMN assigned_vehicle_id INT UNSIGNED NULL AFTER journey_status,
       ADD COLUMN assigned_driver_id INT UNSIGNED NULL AFTER assigned_vehicle_id`);
   }
