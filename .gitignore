@@ -4,3 +4,6 @@ selftest/
 *.log
 .env
 test-output*/
+.superpowers/
+.env.prod
+deploy/cloudflared/credentials.json
